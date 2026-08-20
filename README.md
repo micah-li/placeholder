@@ -71,6 +71,19 @@ H^n(G; M) &\cong \operatorname{Ext}^n_{\mathbb{Z}G}(\mathbb{Z}, M).
 $$
 ```
 
+TikZ diagrams can be written as fenced blocks. They are compiled to SVG files in `math-diary/assets/tikz/` during the build:
+
+````md
+```tikz
+\begin{tikzpicture}
+  \draw[->] (0,0) -- (2,0);
+  \node at (1,0.25) {$f$};
+\end{tikzpicture}
+```
+````
+
+Raw `tikzpicture` and `tikzcd` environments are also supported. TikZ compilation requires a local TeX installation such as MacTeX/TeX Live with `lualatex`, `pdflatex`, or `xelatex`, plus `dvisvgm` or `pdf2svg`.
+
 After adding or editing diary entries, rebuild the section:
 
 ```sh

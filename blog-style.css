@@ -196,6 +196,17 @@
             border-radius: 0.5rem;
             margin: 1.5rem auto;
         }
+
+        .markdown-content .tikz-figure {
+            margin: 1rem 0;
+            text-align: center;
+        }
+
+        .markdown-content .tikz-figure img {
+            border-radius: 0;
+            display: inline-block;
+            margin: 0;
+        }
         
         .markdown-content .math-formula {
             text-align: center;
@@ -412,11 +423,15 @@
         }
 
         .math-diary-content .math-display {
-            background: #f9fafb;
-            border: 1px solid #e5e7eb;
-            border-radius: 0.5rem;
-            margin: 1.5rem 0;
-            padding: 1rem;
+            background: #fff;
+            border: none;
+            border-radius: 0;
+            margin: 0.75rem 0;
+            padding: 0;
+        }
+
+        .math-diary-content .math-display mjx-container[display="true"] {
+            margin: 0.35rem 0 !important;
         }
 
         .diary-entry-nav {
